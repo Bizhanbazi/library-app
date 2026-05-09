@@ -33,7 +33,7 @@ A simple Library app built with Vanilla JavaScript.
 
 ## Live Demo
 
-https://your-username.github.io/library-app/
+https://bizhanbazi.github.io/library-app/
 
 ---
 
