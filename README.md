@@ -41,4 +41,4 @@ https://your-username.github.io/library-app/
  Author
 
 GitHub: https://github.com/your-username
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: https://bizhanbazi.github.io/library-app/
